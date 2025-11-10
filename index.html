@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💿 | Test</title>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        .cuadro {
+            width: 200px;
+            height: 200px;
+            background-color: gray;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<form class="miformulario">
+
+<h1 class="titulo">Test de Programación (* ｀ω′)ノ💻</h1>
+
+<div class="mensaje">
+    ¡Felicidades *Usuario*, haz aprobado el test!
+</div>
+
+<div class="contCampos">
+
+    <div class="campos">
+        <h3>¡Escribe tu nombre!</h3>
+        <input type="text" name="nombre" required>
+    </div>
+
+    <div class="campos">
+        <h3>¿JS y HTML son considerados lenguajes de programación?</h3>
+        <input type="radio" name="pregunta1" value="ambos" required>Si, ambos son lenguajes de programación<br>
+        <input type="radio" name="pregunta1" value="ninguno" required>No, no son lenguajes de programación<br>
+        <input type="radio" name="pregunta1" value="soloJS" required>Solo JS es un lenguaje de programación<br>
+        <input type="radio" name="pregunta1" value="soloHTML" required>Solo HTML es un lenguaje de programación<br>
+    </div>
+
+    <div class="campos">
+        <h3>¿Qué significan las siglas "JS"?</h3>
+        <input type="text" name="pregunta2" required>
+    </div>
+
+    <div class="campos">
+        <h3>¿Para qué se utiliza el ".setAttribute()"? </h3>
+        <select name="pregunta3" required>
+            <option value=""></option>
+            <option value="correcta">Se usa para agregar o modificar atributos en un elemento HTML</option>
+            <option value="color">Sirve para cambiar el color del texto sin CSS</option>
+            <option value="borrar">Se utiliza para borrar atributos del documento</option>
+        </select>
+    </div>
+
+    <div class="campos">
+        <h3>¿Qué hace el document.querySelector()?</h3>
+        <input type="radio" name="pregunta4" value="correcta" required>Selecciona el primer elemento del documento que sea igual a un selector del CSS<br>
+        <input type="radio" name="pregunta4" value="incorrecta" required>Selecciona todos los elementos del documento<br>
+    </div>
+
+    <div class="campos">
+        <h3>¿Qué nos permite hacer posX y posY?</h3>
+        <select name="pregunta5" required>
+            <option value=""></option>
+            <option value="img">Sirven para cambiar el tamaño de una imagen</option>
+            <option value="mover">Mueven automáticamente un elemento por la pantalla</option>
+            <option value="correcta">Obtienen la posición del cursor del mouse en el eje X y Y</option>
+        </select>
+    </div>
+
+    <div class="campos">
+        <h3>¿Qué palabra clave se usa para definir una función en JavaScript?</h3>
+        <input type="text" name="pregunta6" required>
+    </div>
+
+    <div class="campos">
+        <h3>¿En qué se diferencia document.querySelector y getElementById?</h3>
+        <input type="radio" name="pregunta7" value="mismo" required>No hay diferencia, ambos hacen exactamente lo mismo.<br>
+        <input type="radio" name="pregunta7" value="correcta" required>El querySelector() selecciona usando selectores CSS y getElementById() selecciona por el ID del elemento.<br>
+        <input type="radio" name="pregunta7" value="clases" required>El querySelector() solo funciona con clases y no con IDs.<br>
+    </div>
+
+    <div class="campos">
+        <h4>Completa la siguiente frase:</h4>
+        <h3>El comando ___________ se usa para mostrar mensajes en la consola del navegador.</h3>
+        <input type="text" name="pregunta8" required>
+    </div>
+
+    <div class="campos">
+        <h3>¿Cuáles son las formas correctas de nombrar una variable?</h3>
+        <select name="pregunta9" required>
+            <option value=""></option>
+            <option value="correcta">Camel case y Snake case</option>
+            <option value="incorrecta">High case y Low case</option>
+        </select>
+    </div>
+
+    <div class="campos">
+        <h3>¿Cuál de estas variables está escrita de forma incorrecta?</h3>
+        <input type="radio" name="pregunta10" value="snake" required>ejemplo_uno<br>
+        <input type="radio" name="pregunta10" value="correcta" required>ejemplo uno<br>
+        <input type="radio" name="pregunta10" value="camel" required>ejemploUno<br>
+    </div>
+
+</div>
+
+<input type="submit" class="enviar">
+
+</form>
+
+<script src="./codigo.js"></script>
+
+</body>
+</html>
